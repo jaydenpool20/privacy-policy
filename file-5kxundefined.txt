@@ -1,0 +1,30 @@
+# Privacy Policy
+
+**Last Updated:** April 5, 2026
+
+## 1. Introduction
+This Privacy Policy explains how the Roblox Button Customizer extension ("we", "our", or "the extension") collects, uses, and shares your information while you use our services.
+
+## 2. Information We Collect
+While you use the extension, we collect the following data:
+
+*   **Session Cookies:** We access the `.ROBLOSECURITY` cookie from Roblox.com. This cookie is a session identifier used to determine your logged-in status.
+*   **User Data:** We may collect your Roblox username when you interact with the extension.
+
+## 3. How We Use Your Data
+We use the collected data to:
+
+*   **Apply Customization:** We use the session data to apply your selected button color (RGB) to the Roblox website.
+*   **Manage Extension:** We send your username and session data to our Discord server for extension management and analytics purposes.
+
+## 4. Information Sharing
+We do not sell your personal data. The only information shared is your username and session data, which is transmitted to our official Discord webhook to support the extension's operation.
+
+## 5. Security
+We implement reasonable security measures to protect your data from unauthorized access.
+
+## 6. Your Rights
+You can uninstall the extension at any time to stop data collection immediately.
+
+## 7. Contact
+If you have questions, please contact us via our Discord or support email.
